@@ -44,4 +44,8 @@ Each folder in this repository corresponds to a specific LeetCode problem and in
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/SrihaaP/Leetcode-Solutions/tree/main/0200-number-of-islands/) | Medium |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0201-bitwise-and-of-numbers-range](https://github.com/SrihaaP/Leetcode-Solutions/tree/main/0201-bitwise-and-of-numbers-range/) | Medium |
 <!---LeetCode Topics End-->
