@@ -21,3 +21,27 @@ Each folder in this repository corresponds to a specific LeetCode problem and in
 🔗 Connect
 
 • LeetCode Profile: [Visit My LeetCode Profile](Paste Your LeetCode Profile URL Here)
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0200-number-of-islands](https://github.com/SrihaaP/Leetcode-Solutions/tree/main/0200-number-of-islands/) | Medium |
+## Depth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0200-number-of-islands](https://github.com/SrihaaP/Leetcode-Solutions/tree/main/0200-number-of-islands/) | Medium |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0200-number-of-islands](https://github.com/SrihaaP/Leetcode-Solutions/tree/main/0200-number-of-islands/) | Medium |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0200-number-of-islands](https://github.com/SrihaaP/Leetcode-Solutions/tree/main/0200-number-of-islands/) | Medium |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0200-number-of-islands](https://github.com/SrihaaP/Leetcode-Solutions/tree/main/0200-number-of-islands/) | Medium |
+<!---LeetCode Topics End-->
